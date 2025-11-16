@@ -215,7 +215,7 @@ export default function OnboardingPage() {
 
                 {/* Keep the error outside the relative container so it doesn't change the container height */}
                 {fieldError && (
-                  <p className="text-sm text-red-600 mt-2">{fieldError}</p>
+                  <p className="text-sm text-red-600 mt-2 w-full text-center">{fieldError}</p>
                 )}
               </div>
             ) : (
